@@ -1,0 +1,18 @@
+# Core Dependencies (Updated for compatibility)
+langchain==0.3.13
+langchain-openai==0.2.14
+langchain-core==0.3.33
+python-dotenv==1.0.0
+
+# Vector Store for FAQ embeddings (Phase 2)
+faiss-cpu==1.13.0
+chromadb==0.4.22
+
+# Utilities
+pydantic==2.10.5
+pydantic-settings==2.7.1
+
+# Development
+pytest==8.3.4
+pytest-asyncio==0.24.0
+black==24.10.0

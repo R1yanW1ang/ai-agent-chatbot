@@ -1,0 +1,75 @@
+{
+  "faqs": [
+    {
+      "id": "faq_001",
+      "category": "account",
+      "question": "How do I reset my password?",
+      "answer": "I can help you reset your password! Here's what to do:\n\n1. Go to the login page\n2. Click 'Forgot Password'\n3. Enter your email address\n4. Check your email for the reset link\n5. Follow the link and create a new password\n\nIf you don't receive the email within 5 minutes, please check your spam folder or contact support.",
+      "keywords": ["password", "reset", "forgot", "login", "cannot access"]
+    },
+    {
+      "id": "faq_002",
+      "category": "account",
+      "question": "How do I change my email address?",
+      "answer": "Sure! I can help you change your email address. Here's how:\n\n1. Log into your account\n2. Go to Settings > Account\n3. Click 'Change Email'\n4. Enter your new email address\n5. Verify your new email by clicking the confirmation link\n\nNote: You'll need to verify your current password before making this change.",
+      "keywords": ["email", "change", "update", "contact information"]
+    },
+    {
+      "id": "faq_003",
+      "category": "billing",
+      "question": "What are the pricing plans?",
+      "answer": "Great question! Let me break down our pricing for you:\n\n**Basic Plan** - $9/month\n- Up to 5 users\n- 10GB storage\n- Email support\n\n**Pro Plan** - $29/month\n- Up to 25 users\n- 100GB storage\n- Priority email & chat support\n- Advanced analytics\n\n**Enterprise Plan** - Custom pricing\n- Unlimited users\n- Unlimited storage\n- 24/7 phone support\n- Dedicated account manager\n- Custom integrations\n\nAll plans include a 14-day free trial. Visit our pricing page for more details.",
+      "keywords": ["pricing", "plans", "cost", "subscription", "upgrade", "how much"]
+    },
+    {
+      "id": "faq_004",
+      "category": "billing",
+      "question": "How do I cancel my subscription?",
+      "answer": "I understand. Here's how to cancel your subscription:\n\n1. Log into your account\n2. Go to Settings > Billing\n3. Click 'Manage Subscription'\n4. Select 'Cancel Subscription'\n5. Confirm your cancellation\n\nYour access will continue until the end of your current billing period. No refunds for partial months, but you won't be charged again.\n\nIf you have any issues, please contact our billing team at billing@example.com",
+      "keywords": ["cancel", "subscription", "stop payment", "unsubscribe", "terminate"]
+    },
+    {
+      "id": "faq_005",
+      "category": "technical",
+      "question": "Why is the app running slowly?",
+      "answer": "Sorry to hear the app is running slow! Let's troubleshoot this:\n\n1. **Clear your browser cache** - Old cached data can slow things down\n2. **Check your internet connection** - Slow connection = slow app\n3. **Close unused tabs** - Too many tabs can use up memory\n4. **Update your browser** - We support the latest versions\n5. **Disable browser extensions** - Some extensions can interfere\n\nIf the problem persists:\n- Try a different browser\n- Check our status page at status.example.com\n- Contact support with details about your browser and device",
+      "keywords": ["slow", "performance", "loading", "lag", "freezing", "not responding"]
+    },
+    {
+      "id": "faq_006",
+      "category": "technical",
+      "question": "Which browsers are supported?",
+      "answer": "Here's the full list of browsers we support:\n\n**Fully Supported:**\n- Chrome (latest 2 versions)\n- Firefox (latest 2 versions)\n- Safari (latest 2 versions)\n- Edge (latest 2 versions)\n\n**Mobile:**\n- iOS Safari (iOS 14+)\n- Chrome for Android (latest version)\n\nFor the best experience, we recommend keeping your browser up to date. Internet Explorer is no longer supported.",
+      "keywords": ["browser", "compatible", "support", "chrome", "firefox", "safari", "edge"]
+    },
+    {
+      "id": "faq_007",
+      "category": "shipping",
+      "question": "How long does shipping take?",
+      "answer": "Let me give you the shipping timeframes:\n\n**Domestic (US):**\n- Standard: 5-7 business days\n- Express: 2-3 business days\n- Overnight: 1 business day\n\n**International:**\n- Canada: 7-10 business days\n- Europe: 10-15 business days\n- Rest of world: 15-30 business days\n\nShipping times start after your order has been processed (1-2 business days). You'll receive a tracking number via email once your order ships.",
+      "keywords": ["shipping", "delivery", "how long", "when will I receive", "tracking"]
+    },
+    {
+      "id": "faq_008",
+      "category": "shipping",
+      "question": "What is your return policy?",
+      "answer": "I can help with that! Here's our return policy:\n\n**Returns accepted within 30 days** of delivery for:\n- Unused items in original packaging\n- Items with all tags attached\n- Items with proof of purchase\n\n**How to return:**\n1. Log into your account\n2. Go to Orders > Request Return\n3. Select items and reason\n4. Print the prepaid return label\n5. Ship within 7 days\n\n**Refunds:**\n- Processed within 5-7 business days after we receive your return\n- Original payment method\n- Shipping costs are non-refundable (unless item is defective)\n\nFinal sale items and opened software cannot be returned.",
+      "keywords": ["return", "refund", "exchange", "send back", "money back"]
+    },
+    {
+      "id": "faq_009",
+      "category": "account",
+      "question": "How do I delete my account?",
+      "answer": "I understand you want to delete your account. Here's how:\n\n**Important:** This action cannot be undone. All your data will be permanently deleted.\n\n1. Log into your account\n2. Go to Settings > Account\n3. Scroll to 'Danger Zone'\n4. Click 'Delete Account'\n5. Enter your password to confirm\n6. Type 'DELETE' to confirm\n\n**Before deleting:**\n- Download any data you want to keep\n- Cancel any active subscriptions\n- Remove any integrations\n\nIf you're having issues, consider contacting support first - we might be able to help!",
+      "keywords": ["delete", "remove", "close account", "deactivate", "account deletion"]
+    },
+    {
+      "id": "faq_010",
+      "category": "features",
+      "question": "How do I export my data?",
+      "answer": "I can help you export your data! Here's how:\n\n1. Log into your account\n2. Go to Settings > Data & Privacy\n3. Click 'Export Data'\n4. Select what you want to export:\n   - All data (everything)\n   - Specific categories (contacts, messages, files, etc.)\n5. Choose format: CSV, JSON, or PDF\n6. Click 'Request Export'\n\nYou'll receive an email when your export is ready (usually within 24 hours). The download link is valid for 7 days.\n\n**For large exports:**\n- Files are split into multiple downloads\n- Each file is under 2GB\n- All files are in a single ZIP archive",
+      "keywords": ["export", "download", "backup", "data", "save", "archive"]
+    }
+  ]
+}
+
